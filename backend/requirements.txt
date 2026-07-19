@@ -1,0 +1,22 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+scikit-learn==1.5.2
+joblib==1.4.2
+pandas==2.2.3
+python-multipart==0.0.20
+pypdf==5.1.0
+reportlab==4.2.5
+
+# Database (self-contained, no external service)
+sqlalchemy==2.0.36
+greenlet==3.0.3
+
+# Auth (built in-house, no Supabase)
+bcrypt==4.2.1
+pyjwt==2.10.1
+
+# URL reputation check
+httpx==0.28.1
+email-validator==2.2.0

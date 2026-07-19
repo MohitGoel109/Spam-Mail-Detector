@@ -1,0 +1,15 @@
+Subject: Project Update - Q3 Roadmap Review
+
+Hi team,
+
+Just a quick note ahead of tomorrow's meeting. I've attached the updated roadmap doc for
+Q3 based on last week's feedback. A few things to flag before we sync:
+
+1. The API migration is on track for the 15th
+2. We're still waiting on design sign-off for the dashboard redesign
+3. QA has flagged two minor bugs in staging, both low priority
+
+Let me know if you have any questions before tomorrow. Otherwise, see everyone at 10am.
+
+Thanks,
+Sarah
